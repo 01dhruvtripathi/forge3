@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📸 Screenshot Launcher — India eVisa</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #09090b; color: #f4f4f5; min-height: 100vh; padding: 40px; }
+    h1 { font-size: 2rem; margin-bottom: 8px; }
+    .subtitle { color: #71717a; margin-bottom: 40px; }
+    .section { margin-bottom: 40px; }
+    .section-title { font-size: 1.1rem; color: #a78bfa; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 24px;
+      transition: all 0.3s;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+    .card:hover { border-color: #a78bfa; transform: translateY(-2px); box-shadow: 0 8px 30px rgba(124,58,237,0.2); }
+    .card h3 { font-size: 1.1rem; margin-bottom: 4px; }
+    .card p { font-size: 0.85rem; color: #71717a; margin-bottom: 12px; }
+    .card .save-as { font-size: 0.75rem; color: #22d3ee; background: rgba(34,211,238,0.1); padding: 4px 10px; border-radius: 20px; display: inline-block; }
+    .card .emoji { font-size: 2rem; margin-bottom: 12px; }
+    .tip { background: rgba(251,191,36,0.1); border: 1px solid rgba(251,191,36,0.3); border-radius: 12px; padding: 16px; font-size: 0.85rem; color: #fbbf24; margin-bottom: 40px; }
+    .step-num { background: linear-gradient(135deg, #7c3aed, #3b82f6); color: white; width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+
+  <h1>📸 Screenshot Launcher</h1>
+  <p class="subtitle">Click each card to open the page → then press <strong>Win + Shift + S</strong> to screenshot</p>
+
+  <div class="tip">
+    💡 <strong>Tip:</strong> Press <strong>F11</strong> before taking each screenshot for fullscreen (cleaner look). Press F11 again to exit.
+  </div>
+
+  <!-- Step 1A: Website -->
+  <div class="section">
+    <div class="section-title"><span class="step-num">1A</span> Website Screenshots (for 01-website/ folder)</div>
+    <div class="cards">
+      <a class="card" href="index.html" target="_blank">
+        <div class="emoji">🏠</div>
+        <h3>Homepage — Hero Section</h3>
+        <p>Open homepage, screenshot the hero (top area with "Your Gateway to Incredible India")</p>
+        <span class="save-as">💾 Save as: homepage.png</span>
+      </a>
+      <a class="card" href="index.html#visa-types" target="_blank">
+        <div class="emoji">🛂</div>
+        <h3>Homepage — Visa Types</h3>
+        <p>Scrolls directly to visa types section. Screenshot the 4 visa cards.</p>
+        <span class="save-as">💾 Save as: homepage-visa-types.png</span>
+      </a>
+      <a class="card" href="index.html#how-it-works" target="_blank">
+        <div class="emoji">⚡</div>
+        <h3>Homepage — How It Works</h3>
+        <p>Scrolls to the 3-step process section.</p>
+        <span class="save-as">💾 Save as: homepage-steps.png</span>
+      </a>
+      <a class="card" href="index.html#features" target="_blank">
+        <div class="emoji">✨</div>
+        <h3>Homepage — Features</h3>
+        <p>Scrolls to the 6 feature cards section.</p>
+        <span class="save-as">💾 Save as: homepage-features.png</span>
+      </a>
+      <a class="card" href="index.html#testimonials" target="_blank">
+        <div class="emoji">💬</div>
+        <h3>Homepage — Testimonials</h3>
+        <p>Scrolls to the reviews section.</p>
+        <span class="save-as">💾 Save as: homepage-testimonials.png</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Step 1B: Apply Page -->
+  <div class="section">
+    <div class="section-title"><span class="step-num">1B</span> Apply Page Screenshots (for 01-website/ folder)</div>
+    <div class="cards">
+      <a class="card" href="apply.html" target="_blank">
+        <div class="emoji">📝</div>
+        <h3>Apply — Step 1 (Personal Info)</h3>
+        <p>Opens the apply form at Step 1. Screenshot the form with progress bar.</p>
+        <span class="save-as">💾 Save as: apply-form.png</span>
+      </a>
+      <a class="card" href="apply-success.html" target="_blank">
+        <div class="emoji">✅</div>
+        <h3>Apply — Success Screen (Direct Link!)</h3>
+        <p>Opens the success/confirmation screen directly. No form filling needed!</p>
+        <span class="save-as">💾 Save as: apply-success.png</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Step 1C: App Screens -->
+  <div class="section">
+    <div class="section-title"><span class="step-num">1C</span> App Screen Screenshots (for 02-app/ folder)</div>
+    <div class="cards">
+      <a class="card" href="app-screens.html" target="_blank">
+        <div class="emoji">📱</div>
+        <h3>App Screen 1 — Dashboard</h3>
+        <p>Opens all 3 app screens. Screenshot the FIRST phone (Home/Dashboard).</p>
+        <span class="save-as">💾 Save as: app-dashboard.png</span>
+      </a>
+      <a class="card" href="app-screens.html" target="_blank">
+        <div class="emoji">📋</div>
+        <h3>App Screen 2 — Apply</h3>
+        <p>Screenshot the SECOND phone (Apply form with visa type selector).</p>
+        <span class="save-as">💾 Save as: app-apply.png</span>
+      </a>
+      <a class="card" href="app-screens.html" target="_blank">
+        <div class="emoji">📊</div>
+        <h3>App Screen 3 — Track & ETA</h3>
+        <p>Screenshot the THIRD phone (Track status with timeline & progress ring).</p>
+        <span class="save-as">💾 Save as: app-track.png</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Step 1D: Campaign -->
+  <div class="section">
+    <div class="section-title"><span class="step-num">1D</span> Campaign Screenshots (for 03-campaign/ folder)</div>
+    <div class="cards">
+      <a class="card" href="campaign.html" target="_blank">
+        <div class="emoji">📸</div>
+        <h3>Instagram Post (1:1)</h3>
+        <p>Screenshot the SQUARE design (first asset). Crop tightly around the frame.</p>
+        <span class="save-as">💾 Save as: post-1x1.png</span>
+      </a>
+      <a class="card" href="campaign.html" target="_blank">
+        <div class="emoji">📖</div>
+        <h3>Instagram Story (9:16)</h3>
+        <p>Screenshot the TALL design (second asset). Crop tightly around the frame.</p>
+        <span class="save-as">💾 Save as: story-9x16.png</span>
+      </a>
+      <a class="card" href="campaign.html" target="_blank">
+        <div class="emoji">🖼️</div>
+        <h3>Social Banner (Landscape)</h3>
+        <p>Screenshot the WIDE design (third asset). Crop tightly around the frame.</p>
+        <span class="save-as">💾 Save as: banner.png</span>
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application Submitted — India e-Visa</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="apply.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇮🇳</text></svg>">
+</head>
+<body>
+
+  <div class="bg-animated"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar scrolled">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🇮🇳</div>
+        <span>India <span class="text-gradient">eVisa</span></span>
+      </a>
+      <div class="nav-cta">
+        <a href="index.html" class="btn btn-outline btn-sm">← Back to Home</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="apply-section">
+    <div class="apply-container">
+      <div class="form-card glass-card">
+        <!-- Success Screen -->
+        <div class="success-container show">
+          <div class="success-checkmark">✓</div>
+          <h2 class="section-title" style="font-size: 2rem;">Application <span class="text-gradient">Submitted!</span></h2>
+          <div class="india-accent" style="max-width: 150px; margin: var(--space-md) auto;">
+            <span class="saffron"></span>
+            <span class="white"></span>
+            <span class="green"></span>
+          </div>
+          <p style="color: var(--gray-400); margin: var(--space-lg) 0; font-size: 1.05rem; max-width: 500px; margin-left: auto; margin-right: auto;">
+            Your e-Visa application has been received successfully. You'll receive a confirmation email shortly.
+          </p>
+          
+          <div class="success-details glass-card" style="max-width: 400px; margin: var(--space-xl) auto; text-align: left;">
+            <div class="detail-row">
+              <span style="color: var(--gray-400);">Application ID</span>
+              <span style="font-weight: 700; font-family: monospace;">IND-2026-847291</span>
+            </div>
+            <div class="detail-row">
+              <span style="color: var(--gray-400);">Status</span>
+              <span style="color: var(--warning); font-weight: 600;">⏳ Under Review</span>
+            </div>
+            <div class="detail-row">
+              <span style="color: var(--gray-400);">Estimated Approval</span>
+              <span style="color: var(--success); font-weight: 600;">24-72 Hours</span>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap; margin-top: var(--space-xl);">
+            <a href="index.html" class="btn btn-primary">
+              ← Back to Home
+            </a>
+            <button class="btn btn-outline" onclick="window.print()">
+              🖨️ Print Confirmation
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

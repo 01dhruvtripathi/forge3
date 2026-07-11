@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apply for India e-Visa online. Complete the application form in 3 easy steps. Fast processing, secure payment, and instant confirmation.">
+  <title>Apply for India e-Visa — Online Application Form</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="apply.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇮🇳</text></svg>">
+</head>
+<body>
+
+  <!-- Animated Background -->
+  <div class="bg-animated"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🇮🇳</div>
+        <span>India <span class="text-gradient">eVisa</span></span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="index.html#visa-types">Visa Types</a>
+        <a href="index.html#how-it-works">How It Works</a>
+        <a href="index.html#faq">FAQ</a>
+      </div>
+
+      <div class="nav-cta">
+        <a href="index.html" class="btn btn-outline btn-sm">← Back to Home</a>
+      </div>
+
+      <div class="menu-toggle" id="menuToggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Apply Section -->
+  <section class="apply-section">
+    <div class="apply-container">
+      
+      <!-- Header -->
+      <div class="apply-header animate-on-scroll">
+        <span class="section-badge">📋 e-Visa Application</span>
+        <h1 class="section-title" style="font-size: clamp(1.8rem, 4vw, 2.5rem);">
+          Apply for Your <span class="text-gradient">India e-Visa</span>
+        </h1>
+        <div class="india-accent" style="max-width: 150px; margin: var(--space-sm) auto var(--space-md);">
+          <span class="saffron"></span>
+          <span class="white"></span>
+          <span class="green"></span>
+        </div>
+        <p class="section-subtitle centered" style="font-size: 1rem;">
+          Complete the form below. It takes less than 10 minutes.
+        </p>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="progress-bar" id="progressBar">
+        <div class="progress-step">
+          <div>
+            <div class="progress-circle active" id="step1Circle">1</div>
+            <div class="progress-label">Personal</div>
+          </div>
+        </div>
+        <div class="progress-line" id="line1"></div>
+        <div class="progress-step">
+          <div>
+            <div class="progress-circle" id="step2Circle">2</div>
+            <div class="progress-label">Travel</div>
+          </div>
+        </div>
+        <div class="progress-line" id="line2"></div>
+        <div class="progress-step">
+          <div>
+            <div class="progress-circle" id="step3Circle">3</div>
+            <div class="progress-label">Documents</div>
+          </div>
+        </div>
+        <div class="progress-line" id="line3"></div>
+        <div class="progress-step">
+          <div>
+            <div class="progress-circle" id="step4Circle">4</div>
+            <div class="progress-label">Review</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form Container -->
+      <div class="form-card glass-card">
+        <form id="visaForm" onsubmit="return false;">
+          
+          <!-- Step 1: Personal Information -->
+          <div class="form-step active" id="formStep1">
+            <div class="step-header">
+              <h2>👤 Personal Information</h2>
+              <p>Enter your details exactly as they appear on your passport.</p>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="firstName">First Name *</label>
+                <input type="text" class="form-input" id="firstName" placeholder="e.g., John" required>
+                <span class="form-error" id="firstNameError"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="lastName">Last Name *</label>
+                <input type="text" class="form-input" id="lastName" placeholder="e.g., Smith" required>
+                <span class="form-error" id="lastNameError"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="email">Email Address *</label>
+                <input type="email" class="form-input" id="email" placeholder="john@example.com" required>
+                <span class="form-error" id="emailError"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="phone">Phone Number *</label>
+                <input type="tel" class="form-input" id="phone" placeholder="+1 234 567 8900" required>
+                <span class="form-error" id="phoneError"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="dob">Date of Birth *</label>
+                <input type="date" class="form-input" id="dob" required>
+                <span class="form-error" id="dobError"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="nationality">Nationality *</label>
+                <select class="form-select" id="nationality" required>
+                  <option value="">Select your nationality</option>
+                  <option value="US">United States</option>
+                  <option value="GB">United Kingdom</option>
+                  <option value="CA">Canada</option>
+                  <option value="AU">Australia</option>
+                  <option value="DE">Germany</option>
+                  <option value="FR">France</option>
+                  <option value="JP">Japan</option>
+                  <option value="KR">South Korea</option>
+                  <option value="SG">Singapore</option>
+                  <option value="AE">UAE</option>
+                  <option value="BR">Brazil</option>
+                  <option value="MX">Mexico</option>
+                  <option value="ZA">South Africa</option>
+                  <option value="NZ">New Zealand</option>
+                  <option value="IT">Italy</option>
+                  <option value="ES">Spain</option>
+                  <option value="NL">Netherlands</option>
+                  <option value="SE">Sweden</option>
+                  <option value="CH">Switzerland</option>
+                  <option value="OTHER">Other</option>
+                </select>
+                <span class="form-error" id="nationalityError"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="gender">Gender *</label>
+              <div class="radio-group">
+                <label class="radio-option">
+                  <input type="radio" name="gender" value="male" required>
+                  <span class="radio-custom"></span>
+                  Male
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="gender" value="female">
+                  <span class="radio-custom"></span>
+                  Female
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="gender" value="other">
+                  <span class="radio-custom"></span>
+                  Other
+                </label>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <div></div>
+              <button type="button" class="btn btn-primary" onclick="nextStep(1)">
+                Continue → Travel Details
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 2: Travel Details -->
+          <div class="form-step" id="formStep2">
+            <div class="step-header">
+              <h2>✈️ Travel Details</h2>
+              <p>Tell us about your trip to India.</p>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="visaType">Visa Type *</label>
+                <select class="form-select" id="visaType" required>
+                  <option value="">Select visa type</option>
+                  <option value="tourist-30">Tourist e-Visa (30 Days)</option>
+                  <option value="tourist-90">Tourist e-Visa (1 Year)</option>
+                  <option value="tourist-365">Tourist e-Visa (5 Years)</option>
+                  <option value="business">Business e-Visa (1 Year)</option>
+                  <option value="medical">Medical e-Visa (60 Days)</option>
+                  <option value="conference">Conference e-Visa (30 Days)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="portOfArrival">Port of Arrival *</label>
+                <select class="form-select" id="portOfArrival" required>
+                  <option value="">Select airport</option>
+                  <option value="DEL">Delhi (Indira Gandhi International)</option>
+                  <option value="BOM">Mumbai (Chhatrapati Shivaji)</option>
+                  <option value="BLR">Bangalore (Kempegowda International)</option>
+                  <option value="MAA">Chennai (Chennai International)</option>
+                  <option value="CCU">Kolkata (Netaji Subhash Chandra Bose)</option>
+                  <option value="HYD">Hyderabad (Rajiv Gandhi International)</option>
+                  <option value="COK">Kochi (Cochin International)</option>
+                  <option value="GOI">Goa (Dabolim Airport)</option>
+                  <option value="JAI">Jaipur (Jaipur International)</option>
+                  <option value="AMD">Ahmedabad (Sardar Vallabhbhai Patel)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="arrivalDate">Expected Arrival Date *</label>
+                <input type="date" class="form-input" id="arrivalDate" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="departureDate">Expected Departure Date</label>
+                <input type="date" class="form-input" id="departureDate">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="passportNumber">Passport Number *</label>
+                <input type="text" class="form-input" id="passportNumber" placeholder="e.g., AB1234567" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="passportExpiry">Passport Expiry Date *</label>
+                <input type="date" class="form-input" id="passportExpiry" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="address">Address in India (Hotel/Reference) *</label>
+              <input type="text" class="form-input" id="address" placeholder="Hotel name and city" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="purpose">Purpose of Visit *</label>
+              <textarea class="form-input" id="purpose" rows="3" placeholder="Briefly describe the purpose of your visit..." style="resize: vertical;" required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-outline" onclick="prevStep(2)">
+                ← Back
+              </button>
+              <button type="button" class="btn btn-primary" onclick="nextStep(2)">
+                Continue → Documents
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 3: Document Upload -->
+          <div class="form-step" id="formStep3">
+            <div class="step-header">
+              <h2>📄 Upload Documents</h2>
+              <p>Upload clear, high-quality scans of your documents.</p>
+            </div>
+
+            <div class="upload-grid">
+              <div class="upload-card" id="photoUpload">
+                <div class="upload-icon">📸</div>
+                <h3>Passport Photo</h3>
+                <p>Recent photo with white background. Size: 2x2 inches, JPEG/PNG format.</p>
+                <div class="upload-area" onclick="document.getElementById('photoInput').click()">
+                  <div class="upload-placeholder" id="photoPreview">
+                    <span>📤</span>
+                    <span>Click to upload</span>
+                    <span class="upload-hint">Max 5MB</span>
+                  </div>
+                  <input type="file" id="photoInput" accept="image/*" hidden onchange="previewFile(this, 'photoPreview')">
+                </div>
+                <div class="ai-check">
+                  <span class="ai-badge">🤖 AI Check</span>
+                  <span id="photoStatus" class="check-status">Waiting for upload</span>
+                </div>
+              </div>
+
+              <div class="upload-card" id="passportUpload">
+                <div class="upload-icon">📕</div>
+                <h3>Passport Scan</h3>
+                <p>Clear scan of passport first page showing your photo and details.</p>
+                <div class="upload-area" onclick="document.getElementById('passportInput').click()">
+                  <div class="upload-placeholder" id="passportPreview">
+                    <span>📤</span>
+                    <span>Click to upload</span>
+                    <span class="upload-hint">Max 10MB</span>
+                  </div>
+                  <input type="file" id="passportInput" accept="image/*,.pdf" hidden onchange="previewFile(this, 'passportPreview')">
+                </div>
+                <div class="ai-check">
+                  <span class="ai-badge">🤖 AI Check</span>
+                  <span id="passportStatus" class="check-status">Waiting for upload</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-box glass-card" style="margin-top: var(--space-xl);">
+              <h3 style="font-size: 0.95rem; margin-bottom: var(--space-sm);">📋 Document Requirements</h3>
+              <ul class="checklist">
+                <li>✅ Passport must be valid for at least 6 months from arrival date</li>
+                <li>✅ Photo must be recent (taken within last 6 months)</li>
+                <li>✅ White background, no glasses, front-facing</li>
+                <li>✅ File format: JPEG, PNG, or PDF</li>
+                <li>✅ Minimum resolution: 350 x 350 pixels</li>
+              </ul>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-outline" onclick="prevStep(3)">
+                ← Back
+              </button>
+              <button type="button" class="btn btn-primary" onclick="nextStep(3)">
+                Continue → Review
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 4: Review & Submit -->
+          <div class="form-step" id="formStep4">
+            <div class="step-header">
+              <h2>✅ Review & Submit</h2>
+              <p>Please verify all details before submitting your application.</p>
+            </div>
+
+            <div class="review-section">
+              <div class="review-card glass-card">
+                <div class="review-header">
+                  <h3>👤 Personal Information</h3>
+                  <button type="button" class="edit-btn" onclick="goToStep(1)">Edit ✏️</button>
+                </div>
+                <div class="review-grid" id="reviewPersonal">
+                  <!-- Populated by JS -->
+                </div>
+              </div>
+
+              <div class="review-card glass-card">
+                <div class="review-header">
+                  <h3>✈️ Travel Details</h3>
+                  <button type="button" class="edit-btn" onclick="goToStep(2)">Edit ✏️</button>
+                </div>
+                <div class="review-grid" id="reviewTravel">
+                  <!-- Populated by JS -->
+                </div>
+              </div>
+
+              <div class="review-card glass-card">
+                <div class="review-header">
+                  <h3>📄 Documents</h3>
+                  <button type="button" class="edit-btn" onclick="goToStep(3)">Edit ✏️</button>
+                </div>
+                <div class="review-grid" id="reviewDocuments">
+                  <!-- Populated by JS -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Fee Summary -->
+            <div class="fee-summary glass-card">
+              <h3>💰 Fee Summary</h3>
+              <div class="fee-row">
+                <span>Visa Processing Fee</span>
+                <span id="visaFee">$25.00</span>
+              </div>
+              <div class="fee-row">
+                <span>Service Charge</span>
+                <span>$2.50</span>
+              </div>
+              <div class="fee-row">
+                <span>Express Processing</span>
+                <span class="text-gradient">FREE</span>
+              </div>
+              <div class="fee-divider"></div>
+              <div class="fee-row fee-total">
+                <span>Total Amount</span>
+                <span id="totalFee" class="text-gradient">$27.50</span>
+              </div>
+            </div>
+
+            <!-- Terms -->
+            <div class="form-group" style="margin-top: var(--space-xl);">
+              <label class="checkbox-option">
+                <input type="checkbox" id="termsCheck" required>
+                <span class="checkbox-custom"></span>
+                I confirm that all information provided is accurate and I agree to the 
+                <a href="#" style="color: var(--primary-400);">Terms of Service</a> and 
+                <a href="#" style="color: var(--primary-400);">Privacy Policy</a>.
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-outline" onclick="prevStep(4)">
+                ← Back
+              </button>
+              <button type="button" class="btn btn-primary btn-lg" id="submitBtn" onclick="submitForm()">
+                🔒 Pay & Submit Application
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <!-- Success Screen -->
+        <div class="success-container" id="successScreen">
+          <div class="success-checkmark">✓</div>
+          <h2 class="section-title" style="font-size: 2rem;">Application <span class="text-gradient">Submitted!</span></h2>
+          <div class="india-accent" style="max-width: 150px; margin: var(--space-md) auto;">
+            <span class="saffron"></span>
+            <span class="white"></span>
+            <span class="green"></span>
+          </div>
+          <p style="color: var(--gray-400); margin: var(--space-lg) 0; font-size: 1.05rem; max-width: 500px; margin-left: auto; margin-right: auto;">
+            Your e-Visa application has been received successfully. You'll receive a confirmation email shortly.
+          </p>
+          
+          <div class="success-details glass-card" style="max-width: 400px; margin: var(--space-xl) auto; text-align: left;">
+            <div class="detail-row">
+              <span style="color: var(--gray-400);">Application ID</span>
+              <span style="font-weight: 700; font-family: monospace;" id="appId">IND-2026-847291</span>
+            </div>
+            <div class="detail-row">
+              <span style="color: var(--gray-400);">Status</span>
+              <span style="color: var(--warning); font-weight: 600;">⏳ Under Review</span>
+            </div>
+            <div class="detail-row">
+              <span style="color: var(--gray-400);">Estimated Approval</span>
+              <span style="color: var(--success); font-weight: 600;">24-72 Hours</span>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap; margin-top: var(--space-xl);">
+            <a href="index.html" class="btn btn-primary">
+              ← Back to Home
+            </a>
+            <button class="btn btn-outline" onclick="window.print()">
+              🖨️ Print Confirmation
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer (simplified) -->
+  <footer class="footer" style="margin-top: var(--space-xl);">
+    <div class="footer-container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>© 2026 India eVisa Portal. All rights reserved.</span>
+        <div style="display: flex; gap: var(--space-lg); font-size: 0.85rem;">
+          <a href="#" style="color: var(--gray-500);">Privacy Policy</a>
+          <a href="#" style="color: var(--gray-500);">Terms of Service</a>
+          <a href="#" style="color: var(--gray-500);">Contact Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    let currentStep = 1;
+    const totalSteps = 4;
+
+    // ============================================
+    // Step Navigation
+    // ============================================
+    function showStep(step) {
+      // Hide all steps
+      document.querySelectorAll('.form-step').forEach(s => s.classList.remove('active'));
+      
+      // Show target step
+      const targetStep = document.getElementById(`formStep${step}`);
+      if (targetStep) {
+        targetStep.classList.add('active');
+      }
+
+      // Update progress bar
+      for (let i = 1; i <= totalSteps; i++) {
+        const circle = document.getElementById(`step${i}Circle`);
+        if (i < step) {
+          circle.classList.remove('active');
+          circle.classList.add('completed');
+          circle.textContent = '✓';
+        } else if (i === step) {
+          circle.classList.add('active');
+          circle.classList.remove('completed');
+          circle.textContent = i;
+        } else {
+          circle.classList.remove('active', 'completed');
+          circle.textContent = i;
+        }
+      }
+
+      // Update progress lines
+      for (let i = 1; i < totalSteps; i++) {
+        const line = document.getElementById(`line${i}`);
+        if (i < step) {
+          line.classList.add('active');
+        } else {
+          line.classList.remove('active');
+        }
+      }
+
+      currentStep = step;
+      window.scrollTo({ top: 200, behavior: 'smooth' });
+    }
+
+    function nextStep(fromStep) {
+      if (validateStep(fromStep)) {
+        if (fromStep === 3) {
+          populateReview();
+        }
+        showStep(fromStep + 1);
+      }
+    }
+
+    function prevStep(fromStep) {
+      showStep(fromStep - 1);
+    }
+
+    function goToStep(step) {
+      showStep(step);
+    }
+
+    // ============================================
+    // Validation
+    // ============================================
+    function validateStep(step) {
+      let isValid = true;
+
+      if (step === 1) {
+        const fields = [
+          { id: 'firstName', name: 'First name' },
+          { id: 'lastName', name: 'Last name' },
+          { id: 'email', name: 'Email' },
+          { id: 'phone', name: 'Phone' },
+          { id: 'dob', name: 'Date of birth' },
+          { id: 'nationality', name: 'Nationality' }
+        ];
+
+        fields.forEach(field => {
+          const input = document.getElementById(field.id);
+          const error = document.getElementById(field.id + 'Error');
+          
+          if (!input.value.trim()) {
+            input.style.borderColor = 'var(--error)';
+            if (error) error.textContent = `${field.name} is required`;
+            isValid = false;
+          } else {
+            input.style.borderColor = 'var(--glass-border)';
+            if (error) error.textContent = '';
+          }
+        });
+
+        // Validate email format
+        const email = document.getElementById('email');
+        if (email.value && !email.value.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)) {
+          email.style.borderColor = 'var(--error)';
+          document.getElementById('emailError').textContent = 'Please enter a valid email';
+          isValid = false;
+        }
+
+        // Validate gender
+        const genderSelected = document.querySelector('input[name="gender"]:checked');
+        if (!genderSelected) {
+          isValid = false;
+        }
+      }
+
+      if (step === 2) {
+        const requiredFields = ['visaType', 'portOfArrival', 'arrivalDate', 'passportNumber', 'passportExpiry', 'address', 'purpose'];
+        requiredFields.forEach(fieldId => {
+          const input = document.getElementById(fieldId);
+          if (!input.value.trim()) {
+            input.style.borderColor = 'var(--error)';
+            isValid = false;
+          } else {
+            input.style.borderColor = 'var(--glass-border)';
+          }
+        });
+      }
+
+      if (!isValid) {
+        // Shake animation on invalid
+        const formCard = document.querySelector('.form-card');
+        formCard.style.animation = 'shake 0.5s ease';
+        setTimeout(() => formCard.style.animation = '', 500);
+      }
+
+      return isValid;
+    }
+
+    // ============================================
+    // File Preview
+    // ============================================
+    function previewFile(input, previewId) {
+      const preview = document.getElementById(previewId);
+      const statusId = previewId === 'photoPreview' ? 'photoStatus' : 'passportStatus';
+      const status = document.getElementById(statusId);
+
+      if (input.files && input.files[0]) {
+        const file = input.files[0];
+        const reader = new FileReader();
+
+        reader.onload = function(e) {
+          if (file.type.startsWith('image/')) {
+            preview.innerHTML = `<img src="${e.target.result}" alt="Preview" style="max-width: 100%; max-height: 200px; border-radius: var(--radius-md); object-fit: cover;">`;
+          } else {
+            preview.innerHTML = `<span>📄</span><span>${file.name}</span><span class="upload-hint">${(file.size / 1024 / 1024).toFixed(2)} MB</span>`;
+          }
+
+          // Simulate AI check
+          status.textContent = '🔄 Analyzing...';
+          status.style.color = 'var(--warning)';
+          
+          setTimeout(() => {
+            status.textContent = '✅ Document verified';
+            status.style.color = 'var(--success)';
+          }, 2000);
+        };
+
+        reader.readAsDataURL(file);
+      }
+    }
+
+    // ============================================
+    // Review Population
+    // ============================================
+    function populateReview() {
+      // Personal
+      const personalHTML = `
+        <div class="review-item"><span>Name</span><strong>${getValue('firstName')} ${getValue('lastName')}</strong></div>
+        <div class="review-item"><span>Email</span><strong>${getValue('email')}</strong></div>
+        <div class="review-item"><span>Phone</span><strong>${getValue('phone')}</strong></div>
+        <div class="review-item"><span>DOB</span><strong>${getValue('dob')}</strong></div>
+        <div class="review-item"><span>Nationality</span><strong>${getSelectText('nationality')}</strong></div>
+        <div class="review-item"><span>Gender</span><strong>${getRadioValue('gender')}</strong></div>
+      `;
+      document.getElementById('reviewPersonal').innerHTML = personalHTML;
+
+      // Travel
+      const travelHTML = `
+        <div class="review-item"><span>Visa Type</span><strong>${getSelectText('visaType')}</strong></div>
+        <div class="review-item"><span>Port of Arrival</span><strong>${getSelectText('portOfArrival')}</strong></div>
+        <div class="review-item"><span>Arrival</span><strong>${getValue('arrivalDate')}</strong></div>
+        <div class="review-item"><span>Departure</span><strong>${getValue('departureDate') || 'Not specified'}</strong></div>
+        <div class="review-item"><span>Passport No.</span><strong>${getValue('passportNumber')}</strong></div>
+        <div class="review-item"><span>Passport Expiry</span><strong>${getValue('passportExpiry')}</strong></div>
+        <div class="review-item"><span>Address in India</span><strong>${getValue('address')}</strong></div>
+      `;
+      document.getElementById('reviewTravel').innerHTML = travelHTML;
+
+      // Documents
+      const photoUploaded = document.getElementById('photoInput').files.length > 0;
+      const passportUploaded = document.getElementById('passportInput').files.length > 0;
+      const docsHTML = `
+        <div class="review-item"><span>Passport Photo</span><strong>${photoUploaded ? '✅ Uploaded' : '❌ Not uploaded'}</strong></div>
+        <div class="review-item"><span>Passport Scan</span><strong>${passportUploaded ? '✅ Uploaded' : '❌ Not uploaded'}</strong></div>
+      `;
+      document.getElementById('reviewDocuments').innerHTML = docsHTML;
+
+      // Update fees based on visa type
+      const visaType = getValue('visaType');
+      let fee = 25;
+      if (visaType.includes('365') || visaType === 'business') fee = 40;
+      else if (visaType.includes('90')) fee = 25;
+      
+      document.getElementById('visaFee').textContent = `$${fee}.00`;
+      document.getElementById('totalFee').textContent = `$${(fee + 2.5).toFixed(2)}`;
+    }
+
+    function getValue(id) {
+      const el = document.getElementById(id);
+      return el ? el.value : '';
+    }
+
+    function getSelectText(id) {
+      const el = document.getElementById(id);
+      return el ? el.options[el.selectedIndex]?.text || '' : '';
+    }
+
+    function getRadioValue(name) {
+      const checked = document.querySelector(`input[name="${name}"]:checked`);
+      return checked ? checked.value.charAt(0).toUpperCase() + checked.value.slice(1) : '';
+    }
+
+    // ============================================
+    // Form Submission
+    // ============================================
+    function submitForm() {
+      const termsCheck = document.getElementById('termsCheck');
+      if (!termsCheck.checked) {
+        termsCheck.parentElement.style.color = 'var(--error)';
+        setTimeout(() => termsCheck.parentElement.style.color = '', 2000);
+        return;
+      }
+
+      const submitBtn = document.getElementById('submitBtn');
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span class="spinner"></span> Processing Payment...';
+
+      // Generate random application ID
+      const appId = 'IND-2026-' + Math.floor(100000 + Math.random() * 900000);
+      document.getElementById('appId').textContent = appId;
+
+      // Simulate processing
+      setTimeout(() => {
+        document.getElementById('visaForm').style.display = 'none';
+        document.getElementById('progressBar').style.display = 'none';
+        const success = document.getElementById('successScreen');
+        success.classList.add('show');
+
+        // Confetti effect
+        createConfetti();
+      }, 2500);
+    }
+
+    // ============================================
+    // Confetti Effect
+    // ============================================
+    function createConfetti() {
+      const colors = ['#FF9933', '#FFFFFF', '#138808', '#7c3aed', '#22d3ee', '#f472b6'];
+      const container = document.querySelector('.apply-container');
+
+      for (let i = 0; i < 50; i++) {
+        const confetti = document.createElement('div');
+        confetti.style.cssText = `
+          position: absolute;
+          top: 0;
+          left: ${Math.random() * 100}%;
+          width: ${Math.random() * 10 + 5}px;
+          height: ${Math.random() * 10 + 5}px;
+          background: ${colors[Math.floor(Math.random() * colors.length)]};
+          border-radius: ${Math.random() > 0.5 ? '50%' : '0'};
+          animation: confettiFall ${Math.random() * 3 + 2}s ease-out forwards;
+          opacity: ${Math.random() * 0.8 + 0.2};
+          z-index: 100;
+        `;
+        container.appendChild(confetti);
+
+        setTimeout(() => confetti.remove(), 5000);
+      }
+    }
+
+    // ============================================
+    // Mobile menu toggle
+    // ============================================
+    function toggleMenu() {
+      const navLinks = document.getElementById('navLinks');
+      const menuToggle = document.getElementById('menuToggle');
+      navLinks.classList.toggle('active');
+      menuToggle.classList.toggle('active');
+    }
+
+    // ============================================
+    // Scroll animations
+    // ============================================
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+
+    // Set min date for arrival
+    const today = new Date().toISOString().split('T')[0];
+    const arrivalInput = document.getElementById('arrivalDate');
+    if (arrivalInput) arrivalInput.min = today;
+  </script>
+
+</body>
+</html>

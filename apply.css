@@ -1,0 +1,438 @@
+/* ============================================
+   Apply Page — Additional Styles
+   ============================================ */
+
+.apply-section {
+  padding: 7rem var(--space-xl) var(--space-2xl);
+  min-height: 100vh;
+}
+
+.apply-container {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.apply-header {
+  text-align: center;
+  margin-bottom: var(--space-2xl);
+}
+
+/* Form Card */
+.form-card {
+  padding: var(--space-2xl);
+}
+
+.form-step {
+  display: none;
+  animation: fadeInUp 0.4s ease-out;
+}
+
+.form-step.active {
+  display: block;
+}
+
+.step-header {
+  margin-bottom: var(--space-2xl);
+}
+
+.step-header h2 {
+  font-size: 1.5rem;
+  margin-bottom: var(--space-sm);
+}
+
+.step-header p {
+  color: var(--gray-400);
+  font-size: 0.95rem;
+}
+
+/* Form Error */
+.form-error {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--error);
+  margin-top: var(--space-xs);
+  min-height: 1.2em;
+}
+
+/* Radio Buttons */
+.radio-group {
+  display: flex;
+  gap: var(--space-xl);
+  flex-wrap: wrap;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  cursor: pointer;
+  font-size: 0.95rem;
+  color: var(--gray-300);
+  transition: color var(--transition-fast);
+}
+
+.radio-option:hover {
+  color: var(--gray-100);
+}
+
+.radio-option input[type="radio"] {
+  display: none;
+}
+
+.radio-custom {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid var(--glass-border);
+  position: relative;
+  transition: all var(--transition-fast);
+}
+
+.radio-option input[type="radio"]:checked + .radio-custom {
+  border-color: var(--primary-500);
+}
+
+.radio-option input[type="radio"]:checked + .radio-custom::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--gradient-primary);
+}
+
+/* Checkbox */
+.checkbox-option {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: var(--gray-300);
+  line-height: 1.5;
+}
+
+.checkbox-option input[type="checkbox"] {
+  display: none;
+}
+
+.checkbox-custom {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--glass-border);
+  position: relative;
+  transition: all var(--transition-fast);
+  margin-top: 2px;
+}
+
+.checkbox-option input[type="checkbox"]:checked + .checkbox-custom {
+  background: var(--gradient-primary);
+  border-color: transparent;
+}
+
+.checkbox-option input[type="checkbox"]:checked + .checkbox-custom::after {
+  content: '✓';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 0.75rem;
+  color: white;
+  font-weight: 700;
+}
+
+/* Form Actions */
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: var(--space-2xl);
+  padding-top: var(--space-xl);
+  border-top: 1px solid var(--glass-border);
+}
+
+/* Upload Grid */
+.upload-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+}
+
+@media (max-width: 640px) {
+  .upload-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.upload-card {
+  text-align: center;
+}
+
+.upload-icon {
+  font-size: 2rem;
+  margin-bottom: var(--space-sm);
+}
+
+.upload-card h3 {
+  font-size: 1rem;
+  margin-bottom: var(--space-xs);
+}
+
+.upload-card p {
+  font-size: 0.8rem;
+  color: var(--gray-500);
+  margin-bottom: var(--space-md);
+}
+
+.upload-area {
+  border: 2px dashed var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.upload-area:hover {
+  border-color: var(--primary-500);
+  background: rgba(124, 58, 237, 0.05);
+}
+
+.upload-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  color: var(--gray-500);
+  font-size: 0.9rem;
+}
+
+.upload-placeholder span:first-child {
+  font-size: 2rem;
+}
+
+.upload-hint {
+  font-size: 0.75rem !important;
+  color: var(--gray-600) !important;
+}
+
+.ai-check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+  font-size: 0.8rem;
+}
+
+.ai-badge {
+  padding: 0.2rem 0.6rem;
+  background: rgba(124, 58, 237, 0.15);
+  border-radius: var(--radius-full);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--primary-300);
+}
+
+.check-status {
+  color: var(--gray-500);
+}
+
+/* Checklist */
+.checklist {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.checklist li {
+  font-size: 0.85rem;
+  color: var(--gray-400);
+  line-height: 1.5;
+}
+
+/* Review Section */
+.review-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.review-card {
+  padding: var(--space-lg) !important;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-md);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.review-header h3 {
+  font-size: 1rem;
+}
+
+.edit-btn {
+  font-size: 0.8rem;
+  color: var(--primary-400);
+  cursor: pointer;
+  padding: 0.3rem 0.8rem;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(124, 58, 237, 0.3);
+  transition: all var(--transition-fast);
+}
+
+.edit-btn:hover {
+  background: rgba(124, 58, 237, 0.1);
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-sm) var(--space-xl);
+}
+
+@media (max-width: 640px) {
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.review-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-sm) 0;
+}
+
+.review-item span {
+  font-size: 0.8rem;
+  color: var(--gray-500);
+}
+
+.review-item strong {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--gray-200);
+}
+
+/* Fee Summary */
+.fee-summary {
+  margin-top: var(--space-xl);
+  padding: var(--space-lg) !important;
+}
+
+.fee-summary h3 {
+  font-size: 1rem;
+  margin-bottom: var(--space-lg);
+}
+
+.fee-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-sm) 0;
+  font-size: 0.95rem;
+  color: var(--gray-300);
+}
+
+.fee-divider {
+  height: 1px;
+  background: var(--glass-border);
+  margin: var(--space-md) 0;
+}
+
+.fee-total {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--gray-100);
+}
+
+/* Success Details */
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+/* Spinner */
+.spinner {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Shake Animation */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+  20%, 40%, 60%, 80% { transform: translateX(5px); }
+}
+
+/* Confetti */
+@keyframes confettiFall {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(80vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+/* Info Box */
+.info-box {
+  padding: var(--space-lg) !important;
+  background: rgba(124, 58, 237, 0.05) !important;
+  border-color: rgba(124, 58, 237, 0.2) !important;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+  .apply-section {
+    padding: 5rem var(--space-md) var(--space-xl);
+  }
+
+  .form-card {
+    padding: var(--space-lg);
+  }
+
+  .progress-bar {
+    transform: scale(0.85);
+  }
+
+  .form-actions {
+    flex-direction: column-reverse;
+    gap: var(--space-md);
+  }
+
+  .form-actions .btn {
+    width: 100%;
+  }
+}
